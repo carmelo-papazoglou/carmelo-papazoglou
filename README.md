@@ -6,7 +6,7 @@ Hi, I'm Carmelo, a Mathematical Physics student at Queen's University interested
 - [**Depth Anything V2 Stress Test**](https://github.com/carmelo-papazoglou/depth-anything-v2-stress-test): finding where a monocular depth model fails before trusting it on a drone. All three model sizes look straight through glass, and the small model breaks up a reflective railing.
 
 ### Tools
-Python · PyTorch (learning) · Hugging Face · NumPy · PX4 · Gazebo · MAVSDK · Git
+Python · PyTorch · Hugging Face · NumPy · PX4 · Gazebo · MAVSDK · Git
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/carmelo-papazoglou) · carmelo.papazoglou@gmail.com
